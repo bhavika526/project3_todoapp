@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>To-Do List App</title>
+  <meta name="description" content="A simple interactive to-do list built with HTML, CSS and JavaScript.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- STEP 1: HTML layout -->
+  <main class="app">
+    <h1>My To-Do List</h1>
+
+    <!-- Form to add a task -->
+    <form id="task-form" class="task-form">
+      <label for="task-input" class="visually-hidden">New task</label>
+      <input type="text" id="task-input" placeholder="What needs to be done?"
+             maxlength="100" autocomplete="off">
+      <button type="submit" class="add-btn">Add</button>
+    </form>
+
+    <!-- Messages for screen readers and users (errors and updates) -->
+    <p id="message" class="message" role="status" aria-live="polite"></p>
+
+    <!-- The list of tasks is created by script.js -->
+    <ul id="task-list" class="task-list"></ul>
+
+    <p id="empty-message" class="empty">No tasks yet. Add your first task above.</p>
+
+    <!-- Summary and clear button -->
+    <div class="summary">
+      <span id="count">0 tasks left</span>
+      <button type="button" id="clear-btn" class="clear-btn">Clear completed</button>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
